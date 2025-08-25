@@ -1,0 +1,68 @@
+.blog-list h2{
+  text-align: center;
+}
+
+.blog-area, .blog-details{
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.blog-add{
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-direction: column;
+}
+
+.delete-blog{
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-direction: column;
+}
+
+.blog-add button{
+  padding: 6px 16px;
+  background: green;
+  color: white;
+  border-radius: 6px;
+}
+
+.delete-btn{
+  padding: 6px 16px;
+  background: red;
+  color: white;
+  border-radius: 6px;
+}
+
+.search-item, .blog-item{
+   text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+h1, h3{
+  text-align: center;
+}
+.search-box{
+   text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.search-box input ,.blog-add input, .blog-add textarea{
+  width: 30%;
+  padding: 16px;
+ 
+}

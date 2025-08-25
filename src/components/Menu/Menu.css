@@ -1,0 +1,81 @@
+.menubar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav ul{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  
+}
+
+nav ul li{
+  font-size: 18px;
+  list-style: none;
+}
+
+nav ul li a{
+   text-decoration: none;
+}
+
+.btn-area button{
+  padding: 8px 15px;
+  background: gainsboro;
+  color: #000;
+  border-radius: 8px;
+}
+
+.btn-area{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.hamburger{
+  display: none;
+}
+
+.mobile-nav{
+  display: none;
+}
+
+
+.dark{
+  background: #081621;
+  color: white;
+}
+
+
+/* Responsive css */
+
+@media (max-width:540px) {
+  .desktop-nav ul li a{
+    display: none;
+  }
+
+  .mobile-nav{
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    display: block;
+    z-index: 999;
+     background: #081621;
+
+  }
+
+  .mobile-nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 18px;
+  }
+
+  .hamburger{
+    display: block;
+    cursor: pointer;
+  }
+}

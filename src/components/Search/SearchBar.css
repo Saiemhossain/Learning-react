@@ -1,0 +1,48 @@
+.search-box{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 15px;
+}
+
+.search-box input{
+  padding: 8px 20px;
+  width: 500px;
+  border-radius: 6px;
+}
+
+.suggession-item{
+  text-align: center;
+}
+
+.suggession-item img{
+width: 140px;
+}
+
+.suggession{
+  display: flex;
+ padding: 4px 5px;
+  align-items: center;
+  justify-content: space-between;
+  width: 440px;
+  margin: 0 auto;
+  border: 1px solid #ddd;
+  margin-top: 15px;
+}
+
+.suggession img{
+  width: 40px;
+  border-radius: 6px;
+}
+a{
+  text-decoration: none;
+}
+
+.suggession p{
+  text-decoration: none;
+}
+
+.not-found{
+  text-align: center;
+}
